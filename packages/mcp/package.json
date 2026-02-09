@@ -1,0 +1,39 @@
+{
+  "name": "@notesnook/mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for Notesnook - access your notes from Claude and other AI assistants",
+  "license": "GPL-3.0-or-later",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "notesnook-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build",
+    "watch": "npm run build -- --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@notesnook/core": "file:../core",
+    "@notesnook/crypto": "file:../crypto",
+    "@streetwriters/kysely": "^0.27.4",
+    "better-sqlite3-multiple-ciphers": "11.5.0",
+    "hash-wasm": "4.12.0",
+    "sqlite-better-trigram": "^0.0.3",
+    "sqlite-regex": "^0.2.4-alpha.1",
+    "sqlite3-fts5-html": "^0.0.4",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.5",
+    "@types/node": "^18.7.13",
+    "tsup": "^8.1.0",
+    "typescript": "^5.6.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/streetwriters/notesnook.git",
+    "directory": "packages/mcp"
+  }
+}
